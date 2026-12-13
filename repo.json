@@ -1,0 +1,38 @@
+{
+  "type": "ebook",
+  "name": "Harbor Arabic Novels (Experimental)",
+  "plugins": [
+    {
+      "id": "harbor-kolnovel-ar",
+      "name": "ملوك الروايات",
+      "version": "0.1.0",
+      "lang": "ar",
+      "nsfw": false,
+      "entry": "kolnovel.plugin.js"
+    },
+    {
+      "id": "harbor-sunovels-ar",
+      "name": "شمس الروايات",
+      "version": "0.1.0",
+      "lang": "ar",
+      "nsfw": false,
+      "entry": "sunovels.plugin.js"
+    },
+    {
+      "id": "harbor-cenele-ar",
+      "name": "فضاء الروايات",
+      "version": "0.1.0",
+      "lang": "ar",
+      "nsfw": false,
+      "entry": "cenele.plugin.js"
+    },
+    {
+      "id": "harbor-seanovel-ar",
+      "name": "بحر الروايات",
+      "version": "0.1.0",
+      "lang": "ar",
+      "nsfw": false,
+      "entry": "seanovel.plugin.js"
+    }
+  ]
+}
