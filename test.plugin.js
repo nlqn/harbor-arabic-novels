@@ -1,0 +1,1 @@
+const plugin = {id:"harbor-test-book",name:"Harbor Test Book",async popular(){return [{id:"test",title:"كتاب اختبار هاربر"}]},async search(){return this.popular()},async detail(id){return {id,title:"كتاب اختبار هاربر"}},async chapters(){return [{id:"one",chapter:"1",position:0}]},async content(){return "هذا فصل تجريبي لاختبار عمل قارئ هاربر."}};
