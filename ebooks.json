@@ -1,0 +1,42 @@
+{
+  "type": "ebook",
+  "name": "Harbor Arabic Novels",
+  "plugins": [
+    {
+      "id": "harbor-kolnovel-ar",
+      "name": "ملوك الروايات",
+      "version": "0.1.1",
+      "lang": "ar",
+      "nsfw": false,
+      "entry": "kolnovel.plugin.js",
+      "icon": "https://kolnovel.com/favicon.ico"
+    },
+    {
+      "id": "harbor-sunovels-ar",
+      "name": "شمس الروايات",
+      "version": "0.1.1",
+      "lang": "ar",
+      "nsfw": false,
+      "entry": "sunovels.plugin.js",
+      "icon": "https://sunovels.com/favicon.ico"
+    },
+    {
+      "id": "harbor-cenele-ar",
+      "name": "فضاء الروايات",
+      "version": "0.1.1",
+      "lang": "ar",
+      "nsfw": false,
+      "entry": "cenele.plugin.js",
+      "icon": "https://cenele.com/favicon.ico"
+    },
+    {
+      "id": "harbor-seanovel-ar",
+      "name": "بحر الروايات",
+      "version": "0.1.1",
+      "lang": "ar",
+      "nsfw": false,
+      "entry": "seanovel.plugin.js",
+      "icon": "https://seanovel.org/favicon.ico"
+    }
+  ]
+}
