@@ -13,7 +13,7 @@
     {
       "id": "harbor-sunovels-ar",
       "name": "شمس الروايات",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "lang": "ar",
       "nsfw": false,
       "entry": "sunovels.plugin.js"
