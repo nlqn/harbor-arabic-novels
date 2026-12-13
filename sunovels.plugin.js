@@ -3,7 +3,7 @@ const BASE="https://sunovels.com";
 const text=e=>(e?.text()||"").trim(), attr=(e,n)=>e?.attr(n)||"", one=(e,s)=>e?.querySelector(s), all=(e,s)=>e?.querySelectorAll(s)||[];
 function abs(s){if(!s)return undefined;if(/^https?:\/\//i.test(s))return s;if(s.startsWith("//"))return "https:"+s;return BASE+(s.startsWith("/")?s:"/"+s);}
 async function raw(u,o){const r=await harbor.http(abs(u),{responseType:"text",...o});if(!r.ok)throw Error("HTTP "+r.status);return String(r.body||"");}
-async function doc(u){return harbor.parseHtml(await raw(u));}
+const pending=new Map(); async function doc(u){const key=abs(u);const old=pending.get(key);if(old&&Date.now()-old.time<30000)return old.promise;const promise=raw(u).then(h=>harbor.parseHtml(h));pending.set(key,{time:Date.now(),promise});if(pending.size>32)pending.delete(pending.keys().next().value);try{return await promise;}catch(e){pending.delete(key);throw e;}}
 function unique(a){const s=new Set();return a.filter(x=>x?.id&&!s.has(x.id)&&s.add(x.id));}
 function ch(h,t,i,n){return {id:abs(h),title:t,position:i,chapter:n||undefined,language:"ar",pages:0};}
 function prose(d,s){const r=one(d,s);if(!r)throw Error("Chapter unavailable");const p=all(r,"p").map(text).filter(Boolean);if(!p.length)throw Error("No readable paragraphs");return p.join("\n\n");}
